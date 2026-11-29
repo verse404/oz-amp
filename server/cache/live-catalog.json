@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2026-11-28T02:54:36.109Z",
+  "syncedAtIso": "2026-11-29T01:31:43.338Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (15 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -453,35 +453,6 @@
         }
       ],
       "editorialNote": "Four-night Docklands stadium residency spanning late November into early December."
-    },
-    {
-      "id": "dmas-mel-2026",
-      "artist": "DMA'S",
-      "supportActs": [
-        "Royel Otis"
-      ],
-      "tourTitle": "Live at the Gardens Melbourne",
-      "city": "melbourne",
-      "venueId": "mel-rbg",
-      "venueName": "Royal Botanic Gardens Melbourne",
-      "suburb": "Observatory Precinct / South Yarra",
-      "venueTier": "outdoor",
-      "dateIso": "2026-11-28",
-      "doorsTimeLocal": "17:00",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Indie",
-        "Rock & Alternative"
-      ],
-      "promoter": "Frontier Touring",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 109.9,
-      "priceMaxAud": 129.9,
-      "ticketUrl": "https://liveatthegardens.com.au/events/dmas/",
-      "ticketDrops": [],
-      "editorialNote": "Twilight Live at the Gardens outdoor show in Melbourne’s Botanic Gardens precinct."
     },
     {
       "id": "j-cole-mel-2026",
