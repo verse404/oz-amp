@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-11-30T02:08:17.828Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (15 dispatches)",
+  "syncedAtIso": "2026-12-01T09:32:01.824Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (13 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -5018,6 +5018,60 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Black Label Society Announce First Australian Tour In 12 Years With Zakk Sabbath",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-01T06:02:00.000Z",
+      "url": "https://musicfeeds.com.au/news/black-label-society-announce-first-australian-tour-in-12-years-with-zakk-sabbath/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "R&#038;B Icons En Vogue Announce 2027 Australian Tour Celebrating ‘Funky Divas’ &#038; ‘EV3’",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-01T03:27:20.000Z",
+      "url": "https://musicfeeds.com.au/news/rb-icons-en-vogue-announce-2027-australian-tour-celebrating-funky-divas-ev3/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Melbourne Symphony Orchestra To Perform ‘Star Wars: A New Hope’ Live In Concert",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-01T03:14:54.000Z",
+      "url": "https://musicfeeds.com.au/news/melbourne-symphony-orchestra-to-perform-star-wars-a-new-hope-live-in-concert/",
+      "citiesMentioned": [
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Tonight Alive Announce Farewell, Final Australian Tour For 2027",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-11-30T10:29:14.000Z",
+      "url": "https://musicfeeds.com.au/news/tonight-alive-announce-farewell-final-australian-tour-for-2027/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Guns N’ Roses Kick Off 2026 Australian Tour With Mammoth 31-Track Setlist",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-11-30T06:38:35.000Z",
+      "url": "https://musicfeeds.com.au/news/guns-n-roses-kick-off-2026-australian-tour-with-mammoth-31-track-setlist/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "L7 Announce Farewell Australian Tour For 2027",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-11-27T00:18:13.000Z",
@@ -5044,61 +5098,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-11-22T23:40:27.000Z",
       "url": "https://musicfeeds.com.au/news/billy-idol-announces-2027-australian-tour-with-huge-red-hot-summer-shows/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Australian Music Legend Molly Meldrum Dies Aged 83",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-22T23:25:35.000Z",
-      "url": "https://musicfeeds.com.au/news/australian-music-legend-molly-meldrum-dies-aged-83/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Thornhill Announce Mammoth 2027 ‘Summer Slam’ Regional Australian Tour",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-18T11:17:08.000Z",
-      "url": "https://musicfeeds.com.au/news/thornhill-announce-mammoth-2027-summer-slam-regional-australian-tour/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Reliqa Announce 2027 Australian Tour In Support Of New Album ‘High Risk Thoughts’",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-18T10:56:54.000Z",
-      "url": "https://musicfeeds.com.au/news/reliqa-announce-2027-australian-tour-in-support-of-new-album-high-risk-thoughts/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Pitbull Announces Massive 2027 Australian Arena Tour",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-18T10:27:31.000Z",
-      "url": "https://musicfeeds.com.au/news/pitbull-announces-massive-2027-australian-arena-tour/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Brisbane Is Copping A Massive New 17,000-Cap Live Music Arena",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-16T05:57:24.000Z",
-      "url": "https://musicfeeds.com.au/news/brisbane-is-copping-a-massive-new-17000-cap-live-music-arena/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
