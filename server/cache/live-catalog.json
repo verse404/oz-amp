@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-01T09:32:01.824Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (13 dispatches)",
+  "syncedAtIso": "2026-12-02T16:22:20.760Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -453,184 +453,6 @@
         }
       ],
       "editorialNote": "Four-night Docklands stadium residency spanning late November into early December."
-    },
-    {
-      "id": "rise-against-syd-2026",
-      "artist": "Rise Against",
-      "supportActs": [
-        "Dropkick Murphys",
-        "Haywire"
-      ],
-      "tourTitle": "On the Steps Summer Series",
-      "city": "sydney",
-      "venueId": "syd-soh-forecourt",
-      "venueName": "Sydney Opera House Forecourt",
-      "suburb": "Bennelong Point",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-01",
-      "doorsTimeLocal": "17:30",
-      "setTimeLocal": "19:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Metal & Punk",
-        "Rock & Alternative"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 129.9,
-      "priceMaxAud": 159.9,
-      "ticketUrl": "https://www.sydneyoperahouse.com/on-the-steps/rise-against",
-      "ticketDrops": [],
-      "editorialNote": "Open-air punk anthems right beneath the Sydney Harbour Bridge; finishes by 10:00 PM curfew."
-    },
-    {
-      "id": "j-cole-syd-2026",
-      "artist": "J. Cole",
-      "supportActs": [
-        "JID"
-      ],
-      "tourTitle": "The Fall Off World Tour",
-      "city": "sydney",
-      "venueId": "syd-qudos",
-      "venueName": "Qudos Bank Arena",
-      "suburb": "Sydney Olympic Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-01",
-      "additionalDates": [
-        "2026-12-02"
-      ],
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 159.9,
-      "priceMaxAud": 299.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/j-cole-tickets/artist/1474871",
-      "resaleUrl": "https://marketplace.ticketek.com.au/purchase/searchlist?keyword=J.+Cole",
-      "ticketDrops": [],
-      "editorialNote": "Two massive Sydney arena dates kicking off December."
-    },
-    {
-      "id": "james-blake-syd-2026",
-      "artist": "James Blake",
-      "supportActs": [
-        "Oliver Coates"
-      ],
-      "tourTitle": "On the Steps at Sydney Opera House",
-      "city": "sydney",
-      "venueId": "syd-soh-forecourt",
-      "venueName": "Sydney Opera House Forecourt",
-      "suburb": "Bennelong Point",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-02",
-      "doorsTimeLocal": "18:00",
-      "setTimeLocal": "20:00",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Electronic",
-        "Indie",
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Sydney Opera House Presents",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 119,
-      "priceMaxAud": 149,
-      "ticketUrl": "https://www.sydneyoperahouse.com/on-the-steps/james-blake",
-      "ticketDrops": [],
-      "editorialNote": "Sub-bass electronics and grand piano vocals across Sydney Harbour at twilight."
-    },
-    {
-      "id": "sisters-of-mercy-mel-2026",
-      "artist": "The Sisters of Mercy",
-      "supportActs": [
-        "Buzz Kull"
-      ],
-      "tourTitle": "Australian Tour 2026",
-      "city": "melbourne",
-      "venueId": "mel-forum",
-      "venueName": "Forum Melbourne",
-      "suburb": "Melbourne CBD",
-      "venueTier": "theatre",
-      "dateIso": "2026-12-02",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Rock & Alternative",
-        "Indie"
-      ],
-      "promoter": "Destroy All Lines",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 109.9,
-      "priceMaxAud": 129.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/Show.aspx?sh=TSISOM26",
-      "ticketDrops": [],
-      "editorialNote": "Post-punk and gothic rock legends beneath the Forum’s iconic starlit ceiling."
-    },
-    {
-      "id": "all-them-witches-mel-2026",
-      "artist": "All Them Witches",
-      "supportActs": [
-        "Khan"
-      ],
-      "tourTitle": "Melbourne Club Headline",
-      "city": "melbourne",
-      "venueId": "mel-corner",
-      "venueName": "Corner Hotel",
-      "suburb": "Richmond",
-      "venueTier": "club",
-      "dateIso": "2026-12-02",
-      "doorsTimeLocal": "19:30",
-      "setTimeLocal": "21:00",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Rock & Alternative",
-        "Metal & Punk"
-      ],
-      "promoter": "Handsome Tours",
-      "agency": "Oztix",
-      "status": "selling-fast",
-      "priceMinAud": 79.9,
-      "priceMaxAud": 89.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/all-them-witches-tickets/artist/1758749",
-      "ticketDrops": [],
-      "editorialNote": "Nashville psych-blues heavyweights in Richmond’s legendary 800-cap bandroom."
-    },
-    {
-      "id": "joost-klein-mel-2026",
-      "artist": "Joost Klein",
-      "supportActs": [],
-      "tourTitle": "Europapa Australian Tour",
-      "city": "melbourne",
-      "venueId": "mel-festhall",
-      "venueName": "Festival Hall Melbourne",
-      "suburb": "West Melbourne",
-      "venueTier": "arena",
-      "dateIso": "2026-12-02",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Electronic",
-        "Pop",
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 89.9,
-      "priceMaxAud": 109.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/joost-klein-tickets/artist/3151503",
-      "ticketDrops": [],
-      "editorialNote": "High-BPM gabber-pop chaos hits West Melbourne’s historic Festival Hall."
     },
     {
       "id": "dmas-syd-2026",
@@ -3996,7 +3818,7 @@
       ],
       "promoter": "Aunty Meredith",
       "agency": "Official Ballot",
-      "status": "presale-soon",
+      "status": "on-sale",
       "priceMinAud": 488,
       "priceMaxAud": 512,
       "ticketUrl": "https://goldenplains.com.au/",
