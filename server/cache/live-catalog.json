@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2026-12-02T16:22:20.760Z",
+  "syncedAtIso": "2026-12-03T20:41:53.383Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -453,35 +453,6 @@
         }
       ],
       "editorialNote": "Four-night Docklands stadium residency spanning late November into early December."
-    },
-    {
-      "id": "dmas-syd-2026",
-      "artist": "DMA'S",
-      "supportActs": [
-        "Royel Otis"
-      ],
-      "tourTitle": "On the Steps Harbour Hometown Show",
-      "city": "sydney",
-      "venueId": "syd-soh-forecourt",
-      "venueName": "Sydney Opera House Forecourt",
-      "suburb": "Bennelong Point",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-03",
-      "doorsTimeLocal": "17:30",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Indie",
-        "Rock & Alternative"
-      ],
-      "promoter": "Frontier Touring",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 109.9,
-      "priceMaxAud": 139.9,
-      "ticketUrl": "https://www.sydneyoperahouse.com/on-the-steps/dmas",
-      "ticketDrops": [],
-      "editorialNote": "Newtown heroes bring euphoric Britpop-tinged singalongs to the Harbour steps."
     },
     {
       "id": "wolf-alice-syd-2026",
