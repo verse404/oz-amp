@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-03T20:41:53.383Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
+  "syncedAtIso": "2026-12-05T02:36:49.285Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (21 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -411,79 +411,6 @@
   ],
   "concerts": [
     {
-      "id": "harry-styles-mel-2026",
-      "artist": "Harry Styles",
-      "supportActs": [
-        "Wet Leg"
-      ],
-      "tourTitle": "Together, Together Stadium Tour",
-      "city": "melbourne",
-      "venueId": "mel-marvel",
-      "venueName": "Marvel Stadium",
-      "suburb": "Docklands",
-      "venueTier": "stadium",
-      "dateIso": "2026-11-27",
-      "additionalDates": [
-        "2026-11-28",
-        "2026-12-02",
-        "2026-12-04"
-      ],
-      "doorsTimeLocal": "17:30",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Pop",
-        "Rock & Alternative"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 149.9,
-      "priceMaxAud": 399.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/harry-styles-tickets/artist/2366444",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Harry+Styles",
-      "ticketDrops": [
-        {
-          "id": "hs-mel-prod",
-          "kind": "General On-Sale",
-          "label": "Marvel Stadium Production Sightline Drop",
-          "opensAtIso": "2026-11-23T11:00:00+11:00",
-          "codeHint": "Released once stage towers are rigged at Docklands",
-          "bookingUrl": "https://www.ticketmaster.com.au/harry-styles-tickets/artist/2366444"
-        }
-      ],
-      "editorialNote": "Four-night Docklands stadium residency spanning late November into early December."
-    },
-    {
-      "id": "wolf-alice-syd-2026",
-      "artist": "Wolf Alice",
-      "supportActs": [
-        "Teen Jesus and the Jean Teasers"
-      ],
-      "tourTitle": "On the Steps Summer Series",
-      "city": "sydney",
-      "venueId": "syd-soh-forecourt",
-      "venueName": "Sydney Opera House Forecourt",
-      "suburb": "Bennelong Point",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-04",
-      "doorsTimeLocal": "17:30",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Rock & Alternative",
-        "Indie"
-      ],
-      "promoter": "Secret Sounds",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 114.9,
-      "priceMaxAud": 139.9,
-      "ticketUrl": "https://www.sydneyoperahouse.com/on-the-steps/wolf-alice",
-      "ticketDrops": [],
-      "editorialNote": "Mercury Prize-winning London quartet return for a harbourside sunset set."
-    },
-    {
       "id": "spacey-jane-mel-2026",
       "artist": "Spacey Jane",
       "supportActs": [
@@ -515,41 +442,6 @@
       "ticketUrl": "https://www.ticketmaster.com.au/spacey-jane-tickets/artist/2677642",
       "ticketDrops": [],
       "editorialNote": "Two warm summer lawn nights at the Bowl; picnic lawn GA & reserved stalls."
-    },
-    {
-      "id": "good-things-mel-2026",
-      "artist": "Good Things Festival 2026",
-      "supportActs": [
-        "Limp Bizkit",
-        "Simple Plan",
-        "Spiritbox",
-        "Polaris",
-        "Bad Religion",
-        "Alexisonfire"
-      ],
-      "tourTitle": "Good Things Melbourne",
-      "city": "melbourne",
-      "venueId": "mel-flemington",
-      "venueName": "Flemington Park & Racecourse",
-      "suburb": "Flemington",
-      "venueTier": "festival",
-      "dateIso": "2026-12-04",
-      "doorsTimeLocal": "11:30",
-      "setTimeLocal": "12:15",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Festival",
-        "Metal & Punk",
-        "Rock & Alternative"
-      ],
-      "promoter": "Destroy All Lines",
-      "agency": "Oztix",
-      "status": "on-sale",
-      "priceMinAud": 249.9,
-      "priceMaxAud": 269.9,
-      "ticketUrl": "https://www.goodthingsfestival.com.au/",
-      "ticketDrops": [],
-      "editorialNote": "Australia’s premier heavy, punk, and alt-rock multi-stage summer festival."
     },
     {
       "id": "good-things-syd-2026",
@@ -4741,7 +4633,7 @@
       ],
       "promoter": "Live Nation AU",
       "agency": "Ticketek",
-      "status": "presale-soon",
+      "status": "on-sale",
       "priceMinAud": 139.9,
       "priceMaxAud": 249.9,
       "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=UNPQITOS27",
@@ -4785,7 +4677,7 @@
       ],
       "promoter": "Live Nation AU",
       "agency": "Ticketek",
-      "status": "presale-soon",
+      "status": "on-sale",
       "priceMinAud": 139.9,
       "priceMaxAud": 249.9,
       "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=UNPQITOS27",
@@ -4926,13 +4818,6 @@
       "tagline": "Australia’s Biggest Heavy, Alt-Rock & Punk Touring Festival",
       "format": "City Day Festival",
       "stops": [
-        {
-          "city": "melbourne",
-          "state": "VIC",
-          "dateLabel": "Fri 4 Dec 2026",
-          "dateIso": "2026-12-04",
-          "venueName": "Flemington Racecourse"
-        },
         {
           "city": "sydney",
           "state": "NSW",
