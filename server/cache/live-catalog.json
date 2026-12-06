@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-05T02:36:49.285Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (21 dispatches)",
+  "syncedAtIso": "2026-12-06T01:51:35.508Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (20 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -411,132 +411,6 @@
   ],
   "concerts": [
     {
-      "id": "spacey-jane-mel-2026",
-      "artist": "Spacey Jane",
-      "supportActs": [
-        "Phoebe Go",
-        "The Belair Lip Bombs"
-      ],
-      "tourTitle": "If That Makes Sense Summer Tour",
-      "city": "melbourne",
-      "venueId": "mel-bowl",
-      "venueName": "Sidney Myer Music Bowl",
-      "suburb": "Kings Domain",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-04",
-      "additionalDates": [
-        "2026-12-05"
-      ],
-      "doorsTimeLocal": "17:30",
-      "setTimeLocal": "20:30",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Indie",
-        "Rock & Alternative"
-      ],
-      "promoter": "Chugg Entertainment",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 99.9,
-      "priceMaxAud": 129.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/spacey-jane-tickets/artist/2677642",
-      "ticketDrops": [],
-      "editorialNote": "Two warm summer lawn nights at the Bowl; picnic lawn GA & reserved stalls."
-    },
-    {
-      "id": "good-things-syd-2026",
-      "artist": "Good Things Festival 2026",
-      "supportActs": [
-        "Limp Bizkit",
-        "Simple Plan",
-        "Spiritbox",
-        "Polaris",
-        "Bad Religion",
-        "Alexisonfire"
-      ],
-      "tourTitle": "Good Things Sydney",
-      "city": "sydney",
-      "venueId": "syd-showground",
-      "venueName": "Sydney Showground",
-      "suburb": "Sydney Olympic Park",
-      "venueTier": "festival",
-      "dateIso": "2026-12-05",
-      "doorsTimeLocal": "11:30",
-      "setTimeLocal": "12:15",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Festival",
-        "Metal & Punk",
-        "Rock & Alternative"
-      ],
-      "promoter": "Destroy All Lines",
-      "agency": "Oztix",
-      "status": "on-sale",
-      "priceMinAud": 249.9,
-      "priceMaxAud": 269.9,
-      "ticketUrl": "https://www.goodthingsfestival.com.au/",
-      "ticketDrops": [],
-      "editorialNote": "Full five-stage Olympic Park takeover led by Limp Bizkit, Spiritbox & local titans Polaris."
-    },
-    {
-      "id": "joost-klein-syd-2026",
-      "artist": "Joost Klein",
-      "supportActs": [],
-      "tourTitle": "Europapa Australian Tour",
-      "city": "sydney",
-      "venueId": "syd-hordern",
-      "venueName": "Hordern Pavilion",
-      "suburb": "Moore Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-05",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Electronic",
-        "Pop",
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 89.9,
-      "priceMaxAud": 109.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/joost-klein-tickets/artist/3151503",
-      "ticketDrops": [],
-      "editorialNote": "Dutch rave-pop phenomenon takes over Moore Park’s Hordern Pavilion."
-    },
-    {
-      "id": "james-blake-mel-2026",
-      "artist": "James Blake",
-      "supportActs": [
-        "Oliver Coates"
-      ],
-      "tourTitle": "Trying Times Australian Tour",
-      "city": "melbourne",
-      "venueId": "mel-mca",
-      "venueName": "Margaret Court Arena",
-      "suburb": "Melbourne Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-05",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:30",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Electronic",
-        "Indie",
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Secret Sounds",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 119.9,
-      "priceMaxAud": 159.9,
-      "ticketUrl": "https://margaretcourtarena.com.au/event/james-blake-trying-times-australia-tour-melbourne-2026/",
-      "ticketDrops": [],
-      "editorialNote": "Arena-scale sub-bass architecture and grand piano intimacy at Melbourne Park."
-    },
-    {
       "id": "asap-rocky-mel-2026",
       "artist": "A$AP Rocky",
       "supportActs": [
@@ -567,36 +441,6 @@
       "resaleUrl": "https://marketplace.ticketek.com.au/purchase/searchlist?keyword=ASAP+Rocky",
       "ticketDrops": [],
       "editorialNote": "Two huge Rod Laver Arena nights kicking off A$AP Rocky’s Australian arena run."
-    },
-    {
-      "id": "wolf-alice-mel-2026",
-      "artist": "Wolf Alice",
-      "supportActs": [
-        "Folk Bitch Trio",
-        "Swapmeet"
-      ],
-      "tourTitle": "Live at the Gardens Melbourne",
-      "city": "melbourne",
-      "venueId": "mel-rbg",
-      "venueName": "Royal Botanic Gardens Melbourne",
-      "suburb": "Observatory Precinct / South Yarra",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-05",
-      "doorsTimeLocal": "17:00",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Indie",
-        "Rock & Alternative"
-      ],
-      "promoter": "Secret Sounds",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 109.9,
-      "priceMaxAud": 129.9,
-      "ticketUrl": "https://liveatthegardens.com.au/events/wolfalice/",
-      "ticketDrops": [],
-      "editorialNote": "Mercury Prize winners headline Melbourne’s Live at the Gardens summer twilight series."
     },
     {
       "id": "apc-mel-2026",
@@ -4703,6 +4547,17 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "A Perfect Circle 2026 Australian Tour: Here’s The Setlist",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-05T09:58:07.000Z",
+      "url": "https://musicfeeds.com.au/news/a-perfect-circle-2026-australian-tour-heres-the-setlist/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "Black Label Society Announce First Australian Tour In 12 Years With Zakk Sabbath",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-01T06:02:00.000Z",
@@ -4778,17 +4633,6 @@
       ]
     },
     {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Billy Idol Announces 2027 Australian Tour With Huge Red Hot Summer Shows",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-22T23:40:27.000Z",
-      "url": "https://musicfeeds.com.au/news/billy-idol-announces-2027-australian-tour-with-huge-red-hot-summer-shows/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
       "id": "news-radiohead-2027",
       "headline": "Radiohead confirm May–June 2027 Rod Laver Arena & Qudos Bank Arena runs — W.A.S.T.E. registration live",
       "source": "Frontier Touring Radar",
@@ -4812,62 +4656,6 @@
     }
   ],
   "musicFestivals": [
-    {
-      "id": "fest-good-things-2026",
-      "name": "Good Things Festival 2026",
-      "tagline": "Australia’s Biggest Heavy, Alt-Rock & Punk Touring Festival",
-      "format": "City Day Festival",
-      "stops": [
-        {
-          "city": "sydney",
-          "state": "NSW",
-          "dateLabel": "Sat 5 Dec 2026",
-          "dateIso": "2026-12-05",
-          "venueName": "Sydney Showground"
-        }
-      ],
-      "priceAud": 259.9,
-      "status": "on-sale",
-      "agency": "Oztix",
-      "lineupUrl": "https://www.goodthingsfestival.com.au/",
-      "ticketUrl": "https://www.goodthingsfestival.com.au/",
-      "headliners": [
-        "Limp Bizkit",
-        "Simple Plan",
-        "Spiritbox",
-        "Polaris"
-      ],
-      "fullLineup": [
-        "Limp Bizkit",
-        "Simple Plan",
-        "Spiritbox",
-        "Polaris",
-        "The All-American Rejects",
-        "Bad Religion",
-        "Alexisonfire",
-        "Grinspoon",
-        "Millencolin",
-        "Bilmuri",
-        "Ministry",
-        "MxPx",
-        "Neck Deep",
-        "Speed",
-        "Slowly Slowly",
-        "P.O.D.",
-        "The Devil Wears Prada",
-        "All Them Witches",
-        "The Black Queen",
-        "Future Palace",
-        "Headwreck",
-        "The Home Team",
-        "House of Protection",
-        "ivri",
-        "Kami Kehoe",
-        "Locked Shut",
-        "LØLØ",
-        "Voice of Baceprot"
-      ]
-    },
     {
       "id": "fest-meredith-34",
       "name": "Meredith Music Festival #34",
@@ -4927,13 +4715,6 @@
           "dateLabel": "Sat 12 Dec 2026",
           "dateIso": "2026-12-12",
           "venueName": "Sidney Myer Music Bowl"
-        },
-        {
-          "city": "sydney",
-          "state": "NSW",
-          "dateLabel": "Sat 5 Dec 2026",
-          "dateIso": "2026-12-05",
-          "venueName": "The Domain, Sydney"
         }
       ],
       "priceAud": 139.9,
