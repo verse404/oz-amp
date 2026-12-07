@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-06T01:51:35.508Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (20 dispatches)",
+  "syncedAtIso": "2026-12-07T02:01:21.939Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (22 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -441,65 +441,6 @@
       "resaleUrl": "https://marketplace.ticketek.com.au/purchase/searchlist?keyword=ASAP+Rocky",
       "ticketDrops": [],
       "editorialNote": "Two huge Rod Laver Arena nights kicking off A$AP Rocky’s Australian arena run."
-    },
-    {
-      "id": "apc-mel-2026",
-      "artist": "A Perfect Circle & Puscifer",
-      "supportActs": [
-        "Night Club"
-      ],
-      "tourTitle": "Sessanta Australian Tour",
-      "city": "melbourne",
-      "venueId": "mel-rodlaver",
-      "venueName": "Rod Laver Arena",
-      "suburb": "Melbourne Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-06",
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "19:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Rock & Alternative",
-        "Metal & Punk"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 149.9,
-      "priceMaxAud": 259.9,
-      "ticketUrl": "https://www.livenation.com.au/event/a-perfect-circle-melbourne-tickets-edp1659691",
-      "ticketDrops": [],
-      "editorialNote": "Rotating stage sets featuring Maynard James Keenan fronting both bands seamlessly."
-    },
-    {
-      "id": "jordan-rakei-syd-2026",
-      "artist": "Jordan Rakei",
-      "supportActs": [
-        "Allysha Joy"
-      ],
-      "tourTitle": "A Safe Place To Be Wild Tour (FORMA Open-Air)",
-      "city": "sydney",
-      "venueId": "syd-tumbalong-park",
-      "venueName": "Tumbalong Park, Darling Harbour",
-      "suburb": "Darling Harbour",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-06",
-      "doorsTimeLocal": "17:30",
-      "setTimeLocal": "20:00",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Folk & Soul",
-        "Hip-Hop & R&B",
-        "Electronic"
-      ],
-      "promoter": "Handsome Tours",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 94.9,
-      "priceMaxAud": 109.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/jordan-rakei-tickets/artist/2278757",
-      "ticketDrops": [],
-      "editorialNote": "Darling Harbour Tumbalong Park FORMA Open-Air sunset performance before Forum Melbourne."
     },
     {
       "id": "suki-waterhouse-syd-2026",
@@ -4547,6 +4488,61 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "New Found Glory &#038; Alkaline Trio Announce 2027 Australian Tour With Motion City Soundtrack",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-06T22:07:53.000Z",
+      "url": "https://musicfeeds.com.au/news/new-found-glory-alkaline-trio-announce-2027-australian-tour-with-motion-city-soundtrack/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Paul Simon Announces Final Australian Tour For 2027",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-06T21:51:39.000Z",
+      "url": "https://musicfeeds.com.au/news/paul-simon-announces-final-australian-tour-for-2027/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "British India Announce 2027 Australian Tour Celebrating 20 Years Of ‘Guillotine’",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-06T09:35:22.000Z",
+      "url": "https://musicfeeds.com.au/news/british-india-announce-2027-australian-tour-celebrating-20-years-of-guillotine/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Rock For Reform: Nationwide Weekend Of Gigs To Demand Action On Australia’s Grassroots Music Crisis",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-06T09:07:05.000Z",
+      "url": "https://musicfeeds.com.au/news/rock-for-reform-nationwide-weekend-of-gigs-to-demand-action-on-australias-grassroots-music-crisis/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Macklemore Announces 2027 Australian Arena Tour, Supporting Humanitarian Aid",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-06T08:36:15.000Z",
+      "url": "https://musicfeeds.com.au/news/macklemore-announces-2027-australian-arena-tour-supporting-humanitarian-aid/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "A Perfect Circle 2026 Australian Tour: Here’s The Setlist",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-05T09:58:07.000Z",
@@ -4573,60 +4569,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-01T03:27:20.000Z",
       "url": "https://musicfeeds.com.au/news/rb-icons-en-vogue-announce-2027-australian-tour-celebrating-funky-divas-ev3/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Melbourne Symphony Orchestra To Perform ‘Star Wars: A New Hope’ Live In Concert",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-01T03:14:54.000Z",
-      "url": "https://musicfeeds.com.au/news/melbourne-symphony-orchestra-to-perform-star-wars-a-new-hope-live-in-concert/",
-      "citiesMentioned": [
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Tonight Alive Announce Farewell, Final Australian Tour For 2027",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-30T10:29:14.000Z",
-      "url": "https://musicfeeds.com.au/news/tonight-alive-announce-farewell-final-australian-tour-for-2027/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Guns N’ Roses Kick Off 2026 Australian Tour With Mammoth 31-Track Setlist",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-30T06:38:35.000Z",
-      "url": "https://musicfeeds.com.au/news/guns-n-roses-kick-off-2026-australian-tour-with-mammoth-31-track-setlist/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "L7 Announce Farewell Australian Tour For 2027",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-27T00:18:13.000Z",
-      "url": "https://musicfeeds.com.au/news/l7-announce-farewell-australian-tour-for-2027/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "triple j Announces Hottest 100 Of 2026 Voting &#038; Countdown Dates",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-11-26T23:57:43.000Z",
-      "url": "https://musicfeeds.com.au/news/triple-j-announces-hottest-100-of-2026-voting-countdown-dates/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
