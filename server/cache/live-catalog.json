@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-07T02:01:21.939Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (22 dispatches)",
+  "syncedAtIso": "2026-12-08T06:52:21.267Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (19 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -410,38 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "asap-rocky-mel-2026",
-      "artist": "A$AP Rocky",
-      "supportActs": [
-        "Teezo Touchdown"
-      ],
-      "tourTitle": "Don't Be Dumb World Tour",
-      "city": "melbourne",
-      "venueId": "mel-rodlaver",
-      "venueName": "Rod Laver Arena",
-      "suburb": "Melbourne Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-05",
-      "additionalDates": [
-        "2026-12-07"
-      ],
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 159.9,
-      "priceMaxAud": 289.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=UMBREYAM26",
-      "resaleUrl": "https://marketplace.ticketek.com.au/purchase/searchlist?keyword=ASAP+Rocky",
-      "ticketDrops": [],
-      "editorialNote": "Two huge Rod Laver Arena nights kicking off A$AP Rocky’s Australian arena run."
-    },
     {
       "id": "suki-waterhouse-syd-2026",
       "artist": "Suki Waterhouse",
@@ -4488,6 +4456,17 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "The Wailers Announce Mammoth 2027 Australian Tour Celebrating 50 Years Of ‘Exodus’",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-07T22:06:14.000Z",
+      "url": "https://musicfeeds.com.au/news/the-wailers-announce-mammoth-2027-australian-tour-celebrating-50-years-of-exodus/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "New Found Glory &#038; Alkaline Trio Announce 2027 Australian Tour With Motion City Soundtrack",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-06T22:07:53.000Z",
@@ -4558,17 +4537,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-01T06:02:00.000Z",
       "url": "https://musicfeeds.com.au/news/black-label-society-announce-first-australian-tour-in-12-years-with-zakk-sabbath/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "R&#038;B Icons En Vogue Announce 2027 Australian Tour Celebrating ‘Funky Divas’ &#038; ‘EV3’",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-01T03:27:20.000Z",
-      "url": "https://musicfeeds.com.au/news/rb-icons-en-vogue-announce-2027-australian-tour-celebrating-funky-divas-ev3/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
