@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-08T06:52:21.267Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (19 dispatches)",
+  "syncedAtIso": "2026-12-09T04:58:58.481Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (21 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -410,35 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "suki-waterhouse-syd-2026",
-      "artist": "Suki Waterhouse",
-      "supportActs": [
-        "Blusher"
-      ],
-      "tourTitle": "The Loveland Tour (On the Steps)",
-      "city": "sydney",
-      "venueId": "syd-soh-forecourt",
-      "venueName": "Sydney Opera House Forecourt",
-      "suburb": "Bennelong Point",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-08",
-      "doorsTimeLocal": "18:00",
-      "setTimeLocal": "20:00",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Indie",
-        "Pop"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 109.9,
-      "priceMaxAud": 139.9,
-      "ticketUrl": "https://www.sydneyoperahouse.com/on-the-steps/suki-waterhouse",
-      "ticketDrops": [],
-      "editorialNote": "Dreamy 60s-inflected indie-pop at dusk on the Sydney Harbour steps."
-    },
     {
       "id": "asap-rocky-syd-2026",
       "artist": "A$AP Rocky",
@@ -4456,6 +4427,17 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "‘Stranger Things’ Star Finn Wolfhard Announces Debut Australian Tour For 2027",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-08T21:28:08.000Z",
+      "url": "https://musicfeeds.com.au/news/stranger-things-star-finn-wolfhard-announces-debut-australian-tour-for-2027/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "The Wailers Announce Mammoth 2027 Australian Tour Celebrating 50 Years Of ‘Exodus’",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-07T22:06:14.000Z",
@@ -4526,17 +4508,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-05T09:58:07.000Z",
       "url": "https://musicfeeds.com.au/news/a-perfect-circle-2026-australian-tour-heres-the-setlist/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Black Label Society Announce First Australian Tour In 12 Years With Zakk Sabbath",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-01T06:02:00.000Z",
-      "url": "https://musicfeeds.com.au/news/black-label-society-announce-first-australian-tour-in-12-years-with-zakk-sabbath/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
