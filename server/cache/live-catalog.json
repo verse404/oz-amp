@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-09T04:58:58.481Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (21 dispatches)",
+  "syncedAtIso": "2026-12-10T08:59:00.429Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (20 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -450,71 +450,6 @@
         }
       ],
       "editorialNote": "High-voltage Harlem arena production across two consecutive Sydney nights."
-    },
-    {
-      "id": "dijon-mel-2026",
-      "artist": "Dijon",
-      "supportActs": [],
-      "tourTitle": "Australia Headline Tour 2026",
-      "city": "melbourne",
-      "venueId": "mel-mca",
-      "venueName": "Margaret Court Arena",
-      "suburb": "Melbourne Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-09",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Hip-Hop & R&B",
-        "Folk & Soul",
-        "Indie"
-      ],
-      "promoter": "Handsome Tours",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 99.9,
-      "priceMaxAud": 139.9,
-      "ticketUrl": "https://margaretcourtarena.com.au/event/dijon-melbourne-2026/",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Dijon",
-      "ticketDrops": [],
-      "editorialNote": "Meredith headliner brings his raw, improvisational R&B/folk stage setup to Melbourne Park."
-    },
-    {
-      "id": "baby-keem-mel-2026",
-      "artist": "Baby Keem",
-      "supportActs": [
-        "Tanna Leone"
-      ],
-      "tourTitle": "The Ca$ino Australian Tour",
-      "city": "melbourne",
-      "venueId": "mel-festhall",
-      "venueName": "Festival Hall Melbourne",
-      "suburb": "West Melbourne",
-      "venueTier": "arena",
-      "dateIso": "2026-12-09",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "21:00",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Frontier Touring",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 129.9,
-      "priceMaxAud": 159.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/baby-keem-tickets/artist/2688844",
-      "ticketDrops": [
-        {
-          "id": "keem-mel-gp",
-          "kind": "General On-Sale",
-          "label": "Festival Hall General Public On-Sale",
-          "opensAtIso": "2026-11-20T11:00:00+11:00",
-          "bookingUrl": "https://www.ticketmaster.com.au/baby-keem-tickets/artist/2688844"
-        }
-      ],
-      "editorialNote": "Sweaty standing-floor energy inside West Melbourne’s Festival Hall."
     },
     {
       "id": "spacey-jane-syd-2026",
@@ -4427,6 +4362,50 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Sampa The Great Is Bringing Her ‘Nu Zamrock’ Era To Australia In 2027",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-09T23:22:46.000Z",
+      "url": "https://musicfeeds.com.au/news/sampa-the-great-is-bringing-her-nu-zamrock-era-to-australia-in-2027/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Mary’s Launches National Venture To Bring More Live Music To Australian Venues",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-09T23:09:31.000Z",
+      "url": "https://musicfeeds.com.au/news/marys-launches-national-venture-to-bring-more-live-music-to-australian-venues/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Slowly Slowly Are Hitting The Road For A Huge Australian Headline Tour In 2027",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-09T22:56:25.000Z",
+      "url": "https://musicfeeds.com.au/news/slowly-slowly-are-hitting-the-road-for-a-huge-australian-headline-tour-in-2027/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "triple j Farewells Dave Woodhead, Announces 2027 Presenter Lineup Changes",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-09T22:28:26.000Z",
+      "url": "https://musicfeeds.com.au/news/triple-j-farewells-dave-woodhead-announces-2027-presenter-lineup-changes/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "‘Stranger Things’ Star Finn Wolfhard Announces Debut Australian Tour For 2027",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-08T21:28:08.000Z",
@@ -4464,50 +4443,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-06T21:51:39.000Z",
       "url": "https://musicfeeds.com.au/news/paul-simon-announces-final-australian-tour-for-2027/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "British India Announce 2027 Australian Tour Celebrating 20 Years Of ‘Guillotine’",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-06T09:35:22.000Z",
-      "url": "https://musicfeeds.com.au/news/british-india-announce-2027-australian-tour-celebrating-20-years-of-guillotine/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Rock For Reform: Nationwide Weekend Of Gigs To Demand Action On Australia’s Grassroots Music Crisis",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-06T09:07:05.000Z",
-      "url": "https://musicfeeds.com.au/news/rock-for-reform-nationwide-weekend-of-gigs-to-demand-action-on-australias-grassroots-music-crisis/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Macklemore Announces 2027 Australian Arena Tour, Supporting Humanitarian Aid",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-06T08:36:15.000Z",
-      "url": "https://musicfeeds.com.au/news/macklemore-announces-2027-australian-arena-tour-supporting-humanitarian-aid/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "A Perfect Circle 2026 Australian Tour: Here’s The Setlist",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-05T09:58:07.000Z",
-      "url": "https://musicfeeds.com.au/news/a-perfect-circle-2026-australian-tour-heres-the-setlist/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
