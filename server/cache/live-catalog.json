@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-10T08:59:00.429Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (20 dispatches)",
+  "syncedAtIso": "2026-12-11T10:34:39.630Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (23 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -411,47 +411,6 @@
   ],
   "concerts": [
     {
-      "id": "asap-rocky-syd-2026",
-      "artist": "A$AP Rocky",
-      "supportActs": [
-        "Teezo Touchdown"
-      ],
-      "tourTitle": "Don't Be Dumb World Tour",
-      "city": "sydney",
-      "venueId": "syd-qudos",
-      "venueName": "Qudos Bank Arena",
-      "suburb": "Sydney Olympic Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-09",
-      "additionalDates": [
-        "2026-12-10"
-      ],
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 159.9,
-      "priceMaxAud": 289.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=UMBREYAM26",
-      "resaleUrl": "https://marketplace.ticketek.com.au/purchase/searchlist?keyword=A%24AP+Rocky",
-      "ticketDrops": [
-        {
-          "id": "asap-syd-ga-drop",
-          "kind": "Live Nation",
-          "label": "Extra Standing Pit Release",
-          "opensAtIso": "2026-11-24T10:00:00+11:00",
-          "codeHint": "My Live Nation account login required",
-          "bookingUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=UMBREYAM26"
-        }
-      ],
-      "editorialNote": "High-voltage Harlem arena production across two consecutive Sydney nights."
-    },
-    {
       "id": "spacey-jane-syd-2026",
       "artist": "Spacey Jane",
       "supportActs": [
@@ -483,65 +442,6 @@
       "resaleUrl": "https://tixel.com/au/discover/tickets?q=Spacey+Jane",
       "ticketDrops": [],
       "editorialNote": "Two sold-out-leaning harbourside evenings on the Forecourt steps."
-    },
-    {
-      "id": "jordan-rakei-mel-2026",
-      "artist": "Jordan Rakei",
-      "supportActs": [
-        "Allysha Joy"
-      ],
-      "tourTitle": "The Loop Australian Tour",
-      "city": "melbourne",
-      "venueId": "mel-forum",
-      "venueName": "Forum Melbourne",
-      "suburb": "Melbourne CBD",
-      "venueTier": "theatre",
-      "dateIso": "2026-12-10",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Folk & Soul",
-        "Hip-Hop & R&B",
-        "Indie"
-      ],
-      "promoter": "Handsome Tours",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 94.9,
-      "priceMaxAud": 109.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/jordan-rakei-tickets/artist/2278757",
-      "ticketDrops": [],
-      "editorialNote": "Lush neo-soul orchestration tailored to the acoustic warmth of Forum Melbourne."
-    },
-    {
-      "id": "jimmy-eat-world-syd-2026",
-      "artist": "Jimmy Eat World",
-      "supportActs": [
-        "Turnover"
-      ],
-      "tourTitle": "Bleed American 25th Anniversary Sideshow",
-      "city": "sydney",
-      "venueId": "syd-hordern",
-      "venueName": "Hordern Pavilion",
-      "suburb": "Moore Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-10",
-      "doorsTimeLocal": "18:45",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Rock & Alternative",
-        "Metal & Punk"
-      ],
-      "promoter": "Frontier Touring",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 109.9,
-      "priceMaxAud": 129.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=IFYDNTDS26",
-      "ticketDrops": [],
-      "editorialNote": "Arizona emo-rock architects bring wall-to-wall catharsis to the Hordern."
     },
     {
       "id": "guns-n-roses-mel-2026",
