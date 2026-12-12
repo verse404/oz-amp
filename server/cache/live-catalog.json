@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2026-12-11T10:34:39.630Z",
+  "syncedAtIso": "2026-12-12T10:42:27.107Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (23 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -411,95 +411,6 @@
   ],
   "concerts": [
     {
-      "id": "spacey-jane-syd-2026",
-      "artist": "Spacey Jane",
-      "supportActs": [
-        "Phoebe Go"
-      ],
-      "tourTitle": "On the Steps Summer Series",
-      "city": "sydney",
-      "venueId": "syd-soh-forecourt",
-      "venueName": "Sydney Opera House Forecourt",
-      "suburb": "Bennelong Point",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-10",
-      "additionalDates": [
-        "2026-12-11"
-      ],
-      "doorsTimeLocal": "17:30",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Indie",
-        "Rock & Alternative"
-      ],
-      "promoter": "Chugg Entertainment",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 104.9,
-      "priceMaxAud": 129.9,
-      "ticketUrl": "https://www.sydneyoperahouse.com/on-the-steps/spacey-jane",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Spacey+Jane",
-      "ticketDrops": [],
-      "editorialNote": "Two sold-out-leaning harbourside evenings on the Forecourt steps."
-    },
-    {
-      "id": "guns-n-roses-mel-2026",
-      "artist": "Guns N' Roses",
-      "supportActs": [
-        "The Chats",
-        "Cosmic Psychos"
-      ],
-      "tourTitle": "Australia Stadium Tour 2026",
-      "city": "melbourne",
-      "venueId": "mel-marvel",
-      "venueName": "Marvel Stadium",
-      "suburb": "Docklands",
-      "venueTier": "stadium",
-      "dateIso": "2026-12-11",
-      "doorsTimeLocal": "17:00",
-      "setTimeLocal": "19:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Rock & Alternative"
-      ],
-      "promoter": "TEG Dainty",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 159,
-      "priceMaxAud": 399,
-      "ticketUrl": "https://www.livenation.com.au/guns-n-roses-tickets-adp69541",
-      "ticketDrops": [],
-      "editorialNote": "Three-hour stadium marathon supported by Australian pub-punk icons The Chats."
-    },
-    {
-      "id": "babymonster-mel-2026",
-      "artist": "BABYMONSTER",
-      "supportActs": [],
-      "tourTitle": "HELLO MONSTERS World Tour",
-      "city": "melbourne",
-      "venueId": "mel-rodlaver",
-      "venueName": "Rod Laver Arena",
-      "suburb": "Melbourne Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-11",
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "20:00",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "K-Pop & J-Pop",
-        "Pop"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 149.9,
-      "priceMaxAud": 449.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=WKPITKYM26",
-      "ticketDrops": [],
-      "editorialNote": "Debut Melbourne arena headline with live band arrangement and VIP soundcheck packages."
-    },
-    {
       "id": "meredith-34-mel-2026",
       "artist": "Meredith Music Festival #34",
       "supportActs": [
@@ -537,92 +448,6 @@
       "resaleUrl": "https://tixel.com/au/discover/tickets?q=Meredith+Music+Festival+%2334",
       "ticketDrops": [],
       "editorialNote": "Victoria’s sacred single-stage, zero-commercial-sponsor bush amphitheatre weekend."
-    },
-    {
-      "id": "jimmy-eat-world-mel-2026",
-      "artist": "Jimmy Eat World",
-      "supportActs": [
-        "Turnover"
-      ],
-      "tourTitle": "Bleed American 25th Anniversary Tour",
-      "city": "melbourne",
-      "venueId": "mel-mca",
-      "venueName": "Margaret Court Arena",
-      "suburb": "Melbourne Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-11",
-      "doorsTimeLocal": "18:45",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Rock & Alternative",
-        "Metal & Punk"
-      ],
-      "promoter": "Frontier Touring",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 109.9,
-      "priceMaxAud": 139.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=IFYDNTDS26",
-      "ticketDrops": [],
-      "editorialNote": "25 years of Bleed American celebrated in full at Margaret Court Arena."
-    },
-    {
-      "id": "apc-syd-2026",
-      "artist": "A Perfect Circle & Puscifer",
-      "supportActs": [
-        "Night Club"
-      ],
-      "tourTitle": "Sessanta Australian Tour",
-      "city": "sydney",
-      "venueId": "syd-icc",
-      "venueName": "ICC Sydney Aware Super Theatre",
-      "suburb": "Darling Harbour",
-      "venueTier": "theatre",
-      "dateIso": "2026-12-11",
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "19:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Rock & Alternative",
-        "Metal & Punk"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 149.9,
-      "priceMaxAud": 259.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=THIRSTPM26",
-      "ticketDrops": [],
-      "editorialNote": "Sydney Darling Harbour stop of Maynard James Keenan’s dual-band spectacle."
-    },
-    {
-      "id": "charlotte-de-witte-mel-2026",
-      "artist": "Charlotte de Witte",
-      "supportActs": [
-        "Enrico Sangiuliano"
-      ],
-      "tourTitle": "Untitled Group Warehouse Headline",
-      "city": "melbourne",
-      "venueId": "mel-festhall",
-      "venueName": "Festival Hall Melbourne",
-      "suburb": "West Melbourne / The Wool Store",
-      "venueTier": "arena",
-      "dateIso": "2026-12-11",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "22:00",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Electronic"
-      ],
-      "promoter": "Untitled Group",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 119.9,
-      "priceMaxAud": 149.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/charlotte-de-witte-tickets/artist/2459772",
-      "ticketDrops": [],
-      "editorialNote": "Industrial warehouse acid-techno production in West Melbourne presented by Untitled Group."
     },
     {
       "id": "harry-styles-syd-2026",
@@ -4372,53 +4197,6 @@
     }
   ],
   "musicFestivals": [
-    {
-      "id": "fest-meredith-34",
-      "name": "Meredith Music Festival #34",
-      "tagline": "Single-Stage Supernatural Amphitheatre · BYO · Zero Commercial Sponsors",
-      "format": "Multi-Day Camping",
-      "stops": [
-        {
-          "city": "melbourne",
-          "state": "VIC",
-          "dateLabel": "11–13 Dec 2026",
-          "dateIso": "2026-12-11",
-          "venueName": "Meredith Supernatural Amphitheatre"
-        }
-      ],
-      "priceAud": 492,
-      "status": "waitlist-resale",
-      "agency": "Official Ballot",
-      "lineupUrl": "https://mmf.com.au/",
-      "ticketUrl": "https://tixel.com/au/discover/tickets?q=Meredith+Music+Festival",
-      "headliners": [
-        "Dijon",
-        "Eddy Current Suppression Ring",
-        "The Dandy Warhols",
-        "Hiatus Kaiyote"
-      ],
-      "fullLineup": [
-        "Dijon",
-        "Eddy Current Suppression Ring",
-        "The Dandy Warhols",
-        "Hiatus Kaiyote",
-        "underscores",
-        "Fcukers",
-        "DJ Seinfeld",
-        "Fat Dog",
-        "D Train",
-        "Suzanne Ciani",
-        "Show Me The Body",
-        "Mondo Freaks",
-        "Sophia Stel",
-        "Twisted Teens",
-        "Birdsnake",
-        "Emelyne",
-        "The Bures Band",
-        "Nū",
-        "Salmon Sisters"
-      ]
-    },
     {
       "id": "fest-summer-dance-mel",
       "name": "Ministry of Sound: Summer Dance",
