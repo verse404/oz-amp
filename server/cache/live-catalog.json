@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2026-12-12T10:42:27.107Z",
+  "syncedAtIso": "2026-12-13T08:50:39.184Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (23 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -490,64 +490,6 @@
         }
       ],
       "editorialNote": "Two 80,000-strong summer weekend nights at Sydney Olympic Park."
-    },
-    {
-      "id": "charlotte-de-witte-syd-2026",
-      "artist": "Charlotte de Witte",
-      "supportActs": [
-        "Enrico Sangiuliano",
-        "Tangela"
-      ],
-      "tourTitle": "KNTXT Warehouse-Scale Live",
-      "city": "sydney",
-      "venueId": "syd-hordern",
-      "venueName": "Hordern Pavilion",
-      "suburb": "Moore Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-12",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "21:30",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Electronic"
-      ],
-      "promoter": "Untitled Group",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 119.9,
-      "priceMaxAud": 149.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/charlotte-de-witte-tickets/artist/2459772",
-      "ticketDrops": [],
-      "editorialNote": "Belgian acid-techno titan transforms Hordern Pavilion with custom monolithic lighting."
-    },
-    {
-      "id": "suki-waterhouse-mel-2026",
-      "artist": "Suki Waterhouse",
-      "supportActs": [
-        "Blusher"
-      ],
-      "tourTitle": "The Loveland Tour",
-      "city": "melbourne",
-      "venueId": "mel-festhall",
-      "venueName": "Festival Hall Melbourne",
-      "suburb": "West Melbourne",
-      "venueTier": "arena",
-      "dateIso": "2026-12-12",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Indie",
-        "Pop"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 99.9,
-      "priceMaxAud": 129.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/suki-waterhouse-tickets/artist/2872861",
-      "ticketDrops": [],
-      "editorialNote": "Lush indie-pop headline night in West Melbourne."
     },
     {
       "id": "dijon-syd-2026",
@@ -4197,47 +4139,6 @@
     }
   ],
   "musicFestivals": [
-    {
-      "id": "fest-summer-dance-mel",
-      "name": "Ministry of Sound: Summer Dance",
-      "tagline": "CLASSICAL Live Orchestra & International House Icons Under the Stars",
-      "format": "City Day Festival",
-      "stops": [
-        {
-          "city": "melbourne",
-          "state": "VIC",
-          "dateLabel": "Sat 12 Dec 2026",
-          "dateIso": "2026-12-12",
-          "venueName": "Sidney Myer Music Bowl"
-        }
-      ],
-      "priceAud": 139.9,
-      "status": "selling-fast",
-      "agency": "TMRW / Moshtix",
-      "lineupUrl": "https://www.tmrwmusic.com/",
-      "ticketUrl": "https://www.tmrwmusic.com/",
-      "headliners": [
-        "Ministry of Sound Orchestra",
-        "Roger Sanchez",
-        "Braxe + Falcon",
-        "Seb Fontaine"
-      ],
-      "fullLineup": [
-        "Ministry of Sound Orchestra",
-        "Roger Sanchez",
-        "Braxe + Falcon",
-        "Seb Fontaine",
-        "Utah Saints",
-        "K-Klass",
-        "DJ Paulette",
-        "John Course",
-        "Minx",
-        "Sgt Slick",
-        "Kid Kenobi",
-        "Anthony Pappa",
-        "Boogs"
-      ]
-    },
     {
       "id": "fest-btv-2026",
       "name": "Beyond The Valley 2026/2027",
