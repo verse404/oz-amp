@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-13T08:50:39.184Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (23 dispatches)",
+  "syncedAtIso": "2026-12-14T09:06:35.791Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -410,175 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "meredith-34-mel-2026",
-      "artist": "Meredith Music Festival #34",
-      "supportActs": [
-        "Dijon",
-        "Eddy Current Suppression Ring",
-        "The Dandy Warhols",
-        "Hiatus Kaiyote"
-      ],
-      "tourTitle": "Thirty-Fourth Meredith",
-      "city": "melbourne",
-      "venueId": "mel-meredith",
-      "venueName": "Meredith Supernatural Amphitheatre",
-      "suburb": "Meredith (Regional VIC)",
-      "venueTier": "festival",
-      "dateIso": "2026-12-11",
-      "additionalDates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "doorsTimeLocal": "10:00",
-      "setTimeLocal": "15:00",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Festival",
-        "Indie",
-        "Electronic",
-        "Rock & Alternative"
-      ],
-      "promoter": "Aunty Meredith",
-      "agency": "Official Ballot",
-      "status": "waitlist-resale",
-      "priceMinAud": 492,
-      "priceMaxAud": 515,
-      "ticketUrl": "https://mmf.com.au/",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Meredith+Music+Festival+%2334",
-      "ticketDrops": [],
-      "editorialNote": "Victoria’s sacred single-stage, zero-commercial-sponsor bush amphitheatre weekend."
-    },
-    {
-      "id": "harry-styles-syd-2026",
-      "artist": "Harry Styles",
-      "supportActs": [
-        "Wet Leg"
-      ],
-      "tourTitle": "Together, Together Stadium Tour",
-      "city": "sydney",
-      "venueId": "syd-accor",
-      "venueName": "Accor Stadium",
-      "suburb": "Sydney Olympic Park",
-      "venueTier": "stadium",
-      "dateIso": "2026-12-12",
-      "additionalDates": [
-        "2026-12-13"
-      ],
-      "doorsTimeLocal": "17:00",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Pop",
-        "Rock & Alternative"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 149.9,
-      "priceMaxAud": 399.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/harry-styles-tickets/artist/2366444",
-      "resaleUrl": "https://marketplace.ticketek.com.au/purchase/searchlist?keyword=Harry+Styles",
-      "ticketDrops": [
-        {
-          "id": "hs-syd-prod",
-          "kind": "General On-Sale",
-          "label": "Accor Stadium Final Production Hold Release",
-          "opensAtIso": "2026-12-07T10:00:00+11:00",
-          "codeHint": "Ticketek queue lounge opens 15 mins early at 9:45am AEDT",
-          "bookingUrl": "https://www.ticketmaster.com.au/harry-styles-tickets/artist/2366444"
-        }
-      ],
-      "editorialNote": "Two 80,000-strong summer weekend nights at Sydney Olympic Park."
-    },
-    {
-      "id": "dijon-syd-2026",
-      "artist": "Dijon",
-      "supportActs": [],
-      "tourTitle": "Live at Sydney Opera House",
-      "city": "sydney",
-      "venueId": "syd-soh-hall",
-      "venueName": "Sydney Opera House Concert Hall",
-      "suburb": "Bennelong Point",
-      "venueTier": "theatre",
-      "dateIso": "2026-12-12",
-      "additionalDates": [
-        "2026-12-13"
-      ],
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:15",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Hip-Hop & R&B",
-        "Folk & Soul",
-        "Indie"
-      ],
-      "promoter": "Handsome Tours",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 109,
-      "priceMaxAud": 149,
-      "ticketUrl": "https://www.sydneyoperahouse.com/contemporary-music/dijon",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Dijon",
-      "ticketDrops": [],
-      "editorialNote": "Two spellbinding acoustic-meets-electronic R&B nights inside the Concert Hall."
-    },
-    {
-      "id": "babymonster-syd-2026",
-      "artist": "BABYMONSTER",
-      "supportActs": [],
-      "tourTitle": "HELLO MONSTERS World Tour",
-      "city": "sydney",
-      "venueId": "syd-qudos",
-      "venueName": "Qudos Bank Arena",
-      "suburb": "Sydney Olympic Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-13",
-      "doorsTimeLocal": "18:00",
-      "setTimeLocal": "19:30",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "K-Pop & J-Pop",
-        "Pop"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 149.9,
-      "priceMaxAud": 449.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=WKPITKYM26",
-      "ticketDrops": [],
-      "editorialNote": "Sydney leg of YG Entertainment’s powerhouse vocal-rap septet."
-    },
-    {
-      "id": "qotsa-mel-2026",
-      "artist": "Queens of the Stone Age",
-      "supportActs": [
-        "Primus",
-        "Tropical Fuck Storm"
-      ],
-      "tourTitle": "The End Is Nero Final Encore Run",
-      "city": "melbourne",
-      "venueId": "mel-rodlaver",
-      "venueName": "Rod Laver Arena",
-      "suburb": "Melbourne Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-13",
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Rock & Alternative"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 139.9,
-      "priceMaxAud": 199.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=WPSITNS26",
-      "ticketDrops": [],
-      "editorialNote": "Desert-rock swagger paired with Fremantle psych explorers Pond & Melbourne’s Gut Health."
-    },
     {
       "id": "guns-n-roses-syd-2026",
       "artist": "Guns N' Roses",
@@ -4029,6 +3860,36 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Guns N’ Roses Fans Walk Out Of Melbourne Gig Amid Sound Issues",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-13T21:55:46.000Z",
+      "url": "https://musicfeeds.com.au/news/guns-n-roses-fans-walk-out-of-melbourne-gig-amid-sound-issues/",
+      "citiesMentioned": [
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Two Dead, Three Hospitalised Following Sydney Dance Festival",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-13T12:06:36.000Z",
+      "url": "https://musicfeeds.com.au/news/two-dead-three-hospitalised-following-sydney-dance-festival/",
+      "citiesMentioned": [
+        "sydney"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Jimmy Eat World Prove They’re More Than A Nostalgia Act At Sydney’s Hordern Pavilion",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-13T11:42:39.000Z",
+      "url": "https://musicfeeds.com.au/gig/jimmy-eat-world-live-in-sydney-a-quarter-century-of-bleed-american-never-sounded-so-good/",
+      "citiesMentioned": [
+        "sydney"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "Sampa The Great Is Bringing Her ‘Nu Zamrock’ Era To Australia In 2027",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-09T23:22:46.000Z",
@@ -4077,39 +3938,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-08T21:28:08.000Z",
       "url": "https://musicfeeds.com.au/news/stranger-things-star-finn-wolfhard-announces-debut-australian-tour-for-2027/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "The Wailers Announce Mammoth 2027 Australian Tour Celebrating 50 Years Of ‘Exodus’",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-07T22:06:14.000Z",
-      "url": "https://musicfeeds.com.au/news/the-wailers-announce-mammoth-2027-australian-tour-celebrating-50-years-of-exodus/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "New Found Glory &#038; Alkaline Trio Announce 2027 Australian Tour With Motion City Soundtrack",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-06T22:07:53.000Z",
-      "url": "https://musicfeeds.com.au/news/new-found-glory-alkaline-trio-announce-2027-australian-tour-with-motion-city-soundtrack/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Paul Simon Announces Final Australian Tour For 2027",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-06T21:51:39.000Z",
-      "url": "https://musicfeeds.com.au/news/paul-simon-announces-final-australian-tour-for-2027/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
