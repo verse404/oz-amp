@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-14T09:06:35.791Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
+  "syncedAtIso": "2026-12-15T15:04:27.736Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (17 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -410,95 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "guns-n-roses-syd-2026",
-      "artist": "Guns N' Roses",
-      "supportActs": [
-        "The Chats",
-        "Cosmic Psychos"
-      ],
-      "tourTitle": "World Tour 2026",
-      "city": "sydney",
-      "venueId": "syd-showground",
-      "venueName": "Sydney Showground",
-      "suburb": "Sydney Olympic Park (ENGIE Stadium)",
-      "venueTier": "stadium",
-      "dateIso": "2026-12-14",
-      "doorsTimeLocal": "16:30",
-      "setTimeLocal": "19:30",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Rock & Alternative"
-      ],
-      "promoter": "TEG Dainty",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 159.9,
-      "priceMaxAud": 399.9,
-      "ticketUrl": "https://www.livenation.com.au/guns-n-roses-tickets-adp69541",
-      "ticketDrops": [],
-      "editorialNote": "Three-hour Olympic Park stadium marathon with Axl, Slash, and Duff."
-    },
-    {
-      "id": "qotsa-syd-2026",
-      "artist": "Queens of the Stone Age",
-      "supportActs": [
-        "Primus",
-        "Tropical Fuck Storm"
-      ],
-      "tourTitle": "The End Is Nero Final Encore Run",
-      "city": "sydney",
-      "venueId": "syd-qudos",
-      "venueName": "Qudos Bank Arena",
-      "suburb": "Sydney Olympic Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-15",
-      "doorsTimeLocal": "18:30",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Rock & Alternative"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 139.9,
-      "priceMaxAud": 199.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=WPSITNS26",
-      "ticketDrops": [],
-      "editorialNote": "Josh Homme and co. bring ferocious guitar fuzz to Qudos Bank Arena."
-    },
-    {
-      "id": "remi-wolf-syd-2026",
-      "artist": "Remi Wolf",
-      "supportActs": [
-        "Lava La Rue"
-      ],
-      "tourTitle": "Big Ideas Australian Tour",
-      "city": "sydney",
-      "venueId": "syd-enmore",
-      "venueName": "Enmore Theatre",
-      "suburb": "Newtown",
-      "venueTier": "theatre",
-      "dateIso": "2026-12-15",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Indie",
-        "Pop",
-        "Folk & Soul"
-      ],
-      "promoter": "Secret Sounds",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 89.9,
-      "priceMaxAud": 99.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=MUDDYRW26",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Remi+Wolf",
-      "ticketDrops": [],
-      "editorialNote": "Kaleidoscopic funk-pop energy on the sloped Art Deco floor of the Enmore."
-    },
     {
       "id": "baby-keem-syd-2026",
       "artist": "Baby Keem",
@@ -3860,6 +3771,39 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Here’s What Queens Of The Stone Age Are Playing On Their 2026 Australian Tour",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-15T05:58:02.000Z",
+      "url": "https://musicfeeds.com.au/news/heres-what-queens-of-the-stone-age-are-playing-on-their-2026-australian-tour/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Julia Jacklin Announces 2027 Australian Headline Tour",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-15T05:41:18.000Z",
+      "url": "https://musicfeeds.com.au/news/julia-jacklin-announces-2027-australian-headline-tour/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "From Balcony Gigs To Breaking Up Fistfights: Slow Crush Take Us Down Touring Memory Lane",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-15T05:25:26.000Z",
+      "url": "https://musicfeeds.com.au/features/from-balcony-gigs-to-breaking-up-fistfights-slow-crush-take-us-down-touring-memory-lane/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "Guns N’ Roses Fans Walk Out Of Melbourne Gig Amid Sound Issues",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-13T21:55:46.000Z",
@@ -3905,39 +3849,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-09T23:09:31.000Z",
       "url": "https://musicfeeds.com.au/news/marys-launches-national-venture-to-bring-more-live-music-to-australian-venues/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Slowly Slowly Are Hitting The Road For A Huge Australian Headline Tour In 2027",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-09T22:56:25.000Z",
-      "url": "https://musicfeeds.com.au/news/slowly-slowly-are-hitting-the-road-for-a-huge-australian-headline-tour-in-2027/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "triple j Farewells Dave Woodhead, Announces 2027 Presenter Lineup Changes",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-09T22:28:26.000Z",
-      "url": "https://musicfeeds.com.au/news/triple-j-farewells-dave-woodhead-announces-2027-presenter-lineup-changes/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "‘Stranger Things’ Star Finn Wolfhard Announces Debut Australian Tour For 2027",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-08T21:28:08.000Z",
-      "url": "https://musicfeeds.com.au/news/stranger-things-star-finn-wolfhard-announces-debut-australian-tour-for-2027/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
