@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-15T15:04:27.736Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (17 dispatches)",
+  "syncedAtIso": "2026-12-16T09:18:26.688Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (16 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -3771,6 +3771,16 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Melbourne’s Cherry Bar To Become Permanent Home For Lemmy Kilmister’s Ashes",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-16T00:52:18.000Z",
+      "url": "https://musicfeeds.com.au/news/melbournes-cherry-bar-to-become-permanent-home-for-lemmy-kilmisters-ashes/",
+      "citiesMentioned": [
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "Here’s What Queens Of The Stone Age Are Playing On Their 2026 Australian Tour",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-15T05:58:02.000Z",
@@ -3838,17 +3848,6 @@
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-09T23:22:46.000Z",
       "url": "https://musicfeeds.com.au/news/sampa-the-great-is-bringing-her-nu-zamrock-era-to-australia-in-2027/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Mary’s Launches National Venture To Bring More Live Music To Australian Venues",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-09T23:09:31.000Z",
-      "url": "https://musicfeeds.com.au/news/marys-launches-national-venture-to-bring-more-live-music-to-australian-venues/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
