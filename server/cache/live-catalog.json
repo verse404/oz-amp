@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-16T09:18:26.688Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (16 dispatches)",
+  "syncedAtIso": "2026-12-17T01:33:40.086Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -410,52 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "baby-keem-syd-2026",
-      "artist": "Baby Keem",
-      "supportActs": [
-        "Tanna Leone"
-      ],
-      "tourTitle": "The Ca$ino Australian Tour",
-      "city": "sydney",
-      "venueId": "syd-hordern",
-      "venueName": "Hordern Pavilion",
-      "suburb": "Moore Park",
-      "venueTier": "arena",
-      "dateIso": "2026-12-16",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "21:00",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Hip-Hop & R&B"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketmaster",
-      "status": "on-sale",
-      "priceMinAud": 129.9,
-      "priceMaxAud": 169.9,
-      "ticketUrl": "https://www.ticketmaster.com.au/baby-keem-tickets/artist/2688844",
-      "ticketDrops": [
-        {
-          "id": "keem-syd-frontier",
-          "kind": "Live Nation",
-          "label": "My Live Nation 24hr Pre-Sale",
-          "opensAtIso": "2026-11-18T13:00:00+11:00",
-          "closesAtIso": "2026-11-19T13:00:00+11:00",
-          "codeHint": "Sign in with a free My Live Nation account to enter the Hordern queue",
-          "bookingUrl": "https://www.ticketmaster.com.au/baby-keem-tickets/artist/2688844"
-        },
-        {
-          "id": "keem-syd-gp",
-          "kind": "General On-Sale",
-          "label": "General Public On-Sale",
-          "opensAtIso": "2026-11-20T11:00:00+11:00",
-          "codeHint": "Limit 4 GA tickets per transaction",
-          "bookingUrl": "https://www.ticketmaster.com.au/baby-keem-tickets/artist/2688844"
-        }
-      ],
-      "editorialNote": "Intimate Hordern Pavilion capacity for pgLang’s Grammy-winning rap auteur — fast sellout expected."
-    },
     {
       "id": "remi-wolf-mel-2026",
       "artist": "Remi Wolf",
