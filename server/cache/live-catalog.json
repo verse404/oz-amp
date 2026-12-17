@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-17T01:33:40.086Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
+  "syncedAtIso": "2026-12-17T23:47:08.710Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (19 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -410,37 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "remi-wolf-mel-2026",
-      "artist": "Remi Wolf",
-      "supportActs": [
-        "Lava La Rue"
-      ],
-      "tourTitle": "Big Ideas Australian Tour",
-      "city": "melbourne",
-      "venueId": "mel-forum",
-      "venueName": "Forum Melbourne",
-      "suburb": "Melbourne CBD",
-      "venueTier": "theatre",
-      "dateIso": "2026-12-17",
-      "doorsTimeLocal": "19:00",
-      "setTimeLocal": "20:45",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Indie",
-        "Pop",
-        "Folk & Soul"
-      ],
-      "promoter": "Secret Sounds",
-      "agency": "Ticketek",
-      "status": "selling-fast",
-      "priceMinAud": 89.9,
-      "priceMaxAud": 99.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=MUDDYRW26",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Remi+Wolf",
-      "ticketDrops": [],
-      "editorialNote": "High-wire vocal acrobatics and joyous band jams in Melbourne’s beloved Forum."
-    },
     {
       "id": "pond-mel-2026",
       "artist": "POND",
