@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-17T23:47:08.710Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (19 dispatches)",
+  "syncedAtIso": "2026-12-18T23:50:28.403Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -410,36 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "pond-mel-2026",
-      "artist": "POND",
-      "supportActs": [
-        "GUM (DJ)",
-        "rinse"
-      ],
-      "tourTitle": "Stung! End-of-Year Tour",
-      "city": "melbourne",
-      "venueId": "mel-northcote",
-      "venueName": "Northcote Theatre",
-      "suburb": "Northcote",
-      "venueTier": "club",
-      "dateIso": "2026-12-18",
-      "doorsTimeLocal": "19:30",
-      "setTimeLocal": "21:15",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Indie",
-        "Rock & Alternative"
-      ],
-      "promoter": "Spinning Top",
-      "agency": "Moshtix",
-      "status": "on-sale",
-      "priceMinAud": 69.9,
-      "priceMaxAud": 79.9,
-      "ticketUrl": "https://www.moshtix.com.au/v2/event/pond-terrestrials-tour/191494",
-      "ticketDrops": [],
-      "editorialNote": "Sweaty High Street glam-psych celebration before Christmas."
-    },
     {
       "id": "pond-syd-2026",
       "artist": "POND",
