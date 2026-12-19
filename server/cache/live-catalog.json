@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2026-12-18T23:50:28.403Z",
+  "syncedAtIso": "2026-12-19T23:21:35.684Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (18 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -410,35 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "pond-syd-2026",
-      "artist": "POND",
-      "supportActs": [
-        "rinse"
-      ],
-      "tourTitle": "Stung! End-of-Year Tour",
-      "city": "sydney",
-      "venueId": "syd-metro",
-      "venueName": "Metro Theatre",
-      "suburb": "Sydney CBD",
-      "venueTier": "club",
-      "dateIso": "2026-12-19",
-      "doorsTimeLocal": "19:30",
-      "setTimeLocal": "21:15",
-      "timeZone": "Australia/Sydney",
-      "genres": [
-        "Indie",
-        "Rock & Alternative"
-      ],
-      "promoter": "Spinning Top",
-      "agency": "Ticketek",
-      "status": "on-sale",
-      "priceMinAud": 69.9,
-      "priceMaxAud": 79.9,
-      "ticketUrl": "https://premier.ticketek.com.au/shows/show.aspx?sh=PONDTER26",
-      "ticketDrops": [],
-      "editorialNote": "Close-quarters George Street club show with Nick Allbrook in peak theatrical form."
-    },
     {
       "id": "flight-facilities-mel-2026",
       "artist": "Flight Facilities",
