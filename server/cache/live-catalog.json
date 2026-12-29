@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2026-12-28T00:10:09.002Z",
+  "syncedAtIso": "2026-12-29T03:10:12.475Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (12 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -3635,6 +3635,38 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Wildlands Festival 2026/2027: Set Times For Brisbane &#038; Perth",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-28T22:27:59.000Z",
+      "url": "https://musicfeeds.com.au/news/wildlands-festival-2026-2027-set-times-for-brisbane-perth/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Dinosaur Jr. Reschedule 2027 Australian Tour, Add Extra Melbourne Show",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-28T22:10:23.000Z",
+      "url": "https://musicfeeds.com.au/news/dinosaur-jr-reschedule-2027-australian-tour-add-extra-melbourne-show/",
+      "citiesMentioned": [
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Beyond The Valley Scraps Half Of 2026 Festival Due To Extreme Fire Danger",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-28T20:39:54.000Z",
+      "url": "https://musicfeeds.com.au/news/beyond-the-valley-scraps-half-of-2026-festival-due-to-extreme-fire-danger/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "Melbourne’s Cherry Bar To Become Permanent Home For Lemmy Kilmister’s Ashes",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-16T00:52:18.000Z",
@@ -3677,36 +3709,6 @@
       ]
     },
     {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Guns N’ Roses Fans Walk Out Of Melbourne Gig Amid Sound Issues",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-13T21:55:46.000Z",
-      "url": "https://musicfeeds.com.au/news/guns-n-roses-fans-walk-out-of-melbourne-gig-amid-sound-issues/",
-      "citiesMentioned": [
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Two Dead, Three Hospitalised Following Sydney Dance Festival",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-13T12:06:36.000Z",
-      "url": "https://musicfeeds.com.au/news/two-dead-three-hospitalised-following-sydney-dance-festival/",
-      "citiesMentioned": [
-        "sydney"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Jimmy Eat World Prove They’re More Than A Nostalgia Act At Sydney’s Hordern Pavilion",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-13T11:42:39.000Z",
-      "url": "https://musicfeeds.com.au/gig/jimmy-eat-world-live-in-sydney-a-quarter-century-of-bleed-american-never-sounded-so-good/",
-      "citiesMentioned": [
-        "sydney"
-      ]
-    },
-    {
       "id": "rss-aHR0cHM6Ly90b25l",
       "headline": "New Touring Event &#8216;Pressure Point’ Cancelled",
       "source": "Tone Deaf AU",
@@ -3741,96 +3743,6 @@
     }
   ],
   "musicFestivals": [
-    {
-      "id": "fest-btv-2026",
-      "name": "Beyond The Valley 2026/2027",
-      "tagline": "Victoria’s Flagship 4-Day New Year’s Eve Camping & Electronic/Pop Festival",
-      "format": "Multi-Day Camping",
-      "stops": [
-        {
-          "city": "melbourne",
-          "state": "VIC",
-          "dateLabel": "28 Dec 2026 – 1 Jan 2027",
-          "dateIso": "2026-12-28",
-          "venueName": "Barunah Plains (Golden Plains Shire, VIC)"
-        }
-      ],
-      "priceAud": 539,
-      "status": "selling-fast",
-      "agency": "Moshtix",
-      "lineupUrl": "https://www.beyondthevalley.com.au/lineup",
-      "ticketUrl": "https://www.beyondthevalley.com.au/",
-      "headliners": [
-        "John Summit",
-        "Black Eyed Peas",
-        "Skepta",
-        "KI/KI"
-      ],
-      "fullLineup": [
-        "John Summit",
-        "Black Eyed Peas (Exclusive NYE Set)",
-        "Skepta",
-        "KI/KI",
-        "Ocean Alley",
-        "Vince Staples",
-        "Overmono",
-        "Nia Archives",
-        "The Veronicas",
-        "Armand Van Helden",
-        "The Jungle Giants",
-        "Boys Noize",
-        "Disco Lines",
-        "Ewan McVicar",
-        "Jayda G",
-        "Job Jobse",
-        "salute",
-        "Club Angel"
-      ]
-    },
-    {
-      "id": "fest-lost-paradise-2026",
-      "name": "Lost Paradise 2026/2027",
-      "tagline": "NSW’s Premier 4-Day New Year’s Eve Valley Bushland Festival (1hr North of Sydney)",
-      "format": "Multi-Day Camping",
-      "stops": [
-        {
-          "city": "sydney",
-          "state": "NSW",
-          "dateLabel": "28 Dec 2026 – 1 Jan 2027",
-          "dateIso": "2026-12-28",
-          "venueName": "Glenworth Valley (Central Coast / Sydney North, NSW)"
-        }
-      ],
-      "priceAud": 529,
-      "status": "selling-fast",
-      "agency": "Ticketmaster",
-      "lineupUrl": "https://www.lostparadise.com.au/",
-      "ticketUrl": "https://www.lostparadise.com.au/",
-      "headliners": [
-        "John Summit",
-        "Skepta",
-        "Overmono",
-        "KI/KI"
-      ],
-      "fullLineup": [
-        "John Summit",
-        "Skepta",
-        "KI/KI",
-        "Overmono",
-        "Armand Van Helden",
-        "Nia Archives",
-        "The Jungle Giants",
-        "Ewan McVicar",
-        "Sam Alfred",
-        "Chaos in the CBD",
-        "DJ Seinfeld (Live)",
-        "Hot Dub Time Machine",
-        "Partiboi69",
-        "Pretty Girl",
-        "Jayda G",
-        "salute"
-      ]
-    },
     {
       "id": "fest-field-day-2027",
       "name": "Field Day Sydney 2027",
