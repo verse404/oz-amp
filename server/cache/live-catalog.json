@@ -1,6 +1,6 @@
 {
-  "syncedAtIso": "2026-12-30T01:29:49.182Z",
-  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (12 dispatches)",
+  "syncedAtIso": "2026-12-31T01:15:52.710Z",
+  "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (11 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
     {
@@ -3635,6 +3635,27 @@
   "tourNews": [
     {
       "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "The Angels &#038; Dragon To Celebrate 50 Years Of Iconic Hits On Joint 2027 Tour",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-30T03:26:11.000Z",
+      "url": "https://musicfeeds.com.au/news/the-angels-dragon-to-celebrate-50-years-of-iconic-hits-on-joint-2027-tour/",
+      "citiesMentioned": [
+        "sydney",
+        "melbourne"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
+      "headline": "Knocked Loose Add Two Shows To 2027 Australian Tour, Including Special Barricade-Free Sydney Gig",
+      "source": "Music Feeds AU",
+      "publishedAtIso": "2026-12-30T03:01:14.000Z",
+      "url": "https://musicfeeds.com.au/news/knocked-loose-add-two-shows-to-2027-australian-tour-including-special-barricade-free-sydney-gig/",
+      "citiesMentioned": [
+        "sydney"
+      ]
+    },
+    {
+      "id": "rss-aHR0cHM6Ly9tdXNp",
       "headline": "Wildlands Festival 2026/2027: Set Times For Brisbane &#038; Perth",
       "source": "Music Feeds AU",
       "publishedAtIso": "2026-12-28T22:27:59.000Z",
@@ -3676,33 +3697,11 @@
       ]
     },
     {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Here’s What Queens Of The Stone Age Are Playing On Their 2026 Australian Tour",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-15T05:58:02.000Z",
-      "url": "https://musicfeeds.com.au/news/heres-what-queens-of-the-stone-age-are-playing-on-their-2026-australian-tour/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "Julia Jacklin Announces 2027 Australian Headline Tour",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-15T05:41:18.000Z",
-      "url": "https://musicfeeds.com.au/news/julia-jacklin-announces-2027-australian-headline-tour/",
-      "citiesMentioned": [
-        "sydney",
-        "melbourne"
-      ]
-    },
-    {
-      "id": "rss-aHR0cHM6Ly9tdXNp",
-      "headline": "From Balcony Gigs To Breaking Up Fistfights: Slow Crush Take Us Down Touring Memory Lane",
-      "source": "Music Feeds AU",
-      "publishedAtIso": "2026-12-15T05:25:26.000Z",
-      "url": "https://musicfeeds.com.au/features/from-balcony-gigs-to-breaking-up-fistfights-slow-crush-take-us-down-touring-memory-lane/",
+      "id": "rss-aHR0cHM6Ly90b25l",
+      "headline": "New Touring Event &#8216;Pressure Point’ Cancelled",
+      "source": "Tone Deaf AU",
+      "publishedAtIso": "2026-12-22T00:51:49.000Z",
+      "url": "https://tonedeaf.thebrag.com/pressure-point-festival-2027-cancelled/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
@@ -3710,10 +3709,10 @@
     },
     {
       "id": "rss-aHR0cHM6Ly90b25l",
-      "headline": "New Touring Event &#8216;Pressure Point’ Cancelled",
+      "headline": "Powderfinger Share Photo From First Reunion Tour Rehearsal",
       "source": "Tone Deaf AU",
-      "publishedAtIso": "2026-12-22T00:51:49.000Z",
-      "url": "https://tonedeaf.thebrag.com/pressure-point-festival-2027-cancelled/",
+      "publishedAtIso": "2026-12-21T21:11:08.000Z",
+      "url": "https://tonedeaf.thebrag.com/powderfinger-rehearsal-photo-2027-tour/",
       "citiesMentioned": [
         "sydney",
         "melbourne"
