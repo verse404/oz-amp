@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2026-12-31T01:15:52.710Z",
+  "syncedAtIso": "2027-01-01T01:33:23.548Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (11 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -410,47 +410,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "flight-facilities-mel-2026",
-      "artist": "Flight Facilities",
-      "supportActs": [
-        "Major Lazer",
-        "CC:DISCO!",
-        "Miami Horror"
-      ],
-      "tourTitle": "New Year's at the Bowl",
-      "city": "melbourne",
-      "venueId": "mel-bowl",
-      "venueName": "Sidney Myer Music Bowl",
-      "suburb": "Kings Domain",
-      "venueTier": "outdoor",
-      "dateIso": "2026-12-31",
-      "doorsTimeLocal": "16:00",
-      "setTimeLocal": "22:30",
-      "timeZone": "Australia/Melbourne",
-      "genres": [
-        "Electronic",
-        "Pop"
-      ],
-      "promoter": "Live Nation AU",
-      "agency": "Ticketmaster",
-      "status": "selling-fast",
-      "priceMinAud": 159.9,
-      "priceMaxAud": 219.9,
-      "ticketUrl": "https://www.livenation.com.au/flight-facilities-tickets-adp352180",
-      "resaleUrl": "https://tixel.com/au/discover/tickets?q=Flight+Facilities",
-      "ticketDrops": [
-        {
-          "id": "ff-mel-final-release",
-          "kind": "General On-Sale",
-          "label": "NYE Lawn Final Allocation Session",
-          "opensAtIso": "2026-11-26T11:00:00+11:00",
-          "codeHint": "Final Kings Domain NYE lawn release via Live Nation AU",
-          "bookingUrl": "https://www.livenation.com.au/flight-facilities-tickets-adp352180"
-        }
-      ],
-      "editorialNote": "Midnight Melbourne skyline countdown headlined by Flight Facilities at Sidney Myer Music Bowl."
-    },
     {
       "id": "nia-archives-mel-2027",
       "artist": "Nia Archives",
