@@ -1,5 +1,5 @@
 {
-  "syncedAtIso": "2027-01-01T01:33:23.548Z",
+  "syncedAtIso": "2027-01-02T01:29:51.514Z",
   "liveSyncSource": "Verified Sydney & Melbourne Slate + Live AU Tour Press (11 dispatches)",
   "ticketmasterConfigured": false,
   "venues": [
@@ -3701,90 +3701,6 @@
     }
   ],
   "musicFestivals": [
-    {
-      "id": "fest-field-day-2027",
-      "name": "Field Day Sydney 2027",
-      "tagline": "Iconic New Year’s Day Electronic, Bass & Dance Party in the Domain",
-      "format": "City Day Festival",
-      "stops": [
-        {
-          "city": "sydney",
-          "state": "NSW",
-          "dateLabel": "Fri 1 Jan 2027 (NYD)",
-          "dateIso": "2027-01-01",
-          "venueName": "The Domain, Sydney CBD"
-        }
-      ],
-      "priceAud": 209.9,
-      "status": "selling-fast",
-      "agency": "Moshtix",
-      "lineupUrl": "https://fieldday.com.au/",
-      "ticketUrl": "https://fieldday.com.au/",
-      "headliners": [
-        "Major Lazer",
-        "Sub Focus",
-        "Mall Grab",
-        "Andy C"
-      ],
-      "fullLineup": [
-        "Major Lazer",
-        "Sub Focus",
-        "Mall Grab",
-        "Andy C",
-        "Elderbrook",
-        "Boys Noize",
-        "Hannah Laing",
-        "Łaszewo",
-        "Nimino",
-        "MPH",
-        "Oppidan",
-        "Southstar",
-        "Club Angel",
-        "2charm",
-        "Funk Tribu",
-        "Tiff Cornish"
-      ]
-    },
-    {
-      "id": "fest-ltec-2027",
-      "name": "Let Them Eat Cake NYD 2027",
-      "tagline": "Melbourne’s Signature New Year’s Day Open-Air Electronic & Left-Field Garden Party",
-      "format": "City Day Festival",
-      "stops": [
-        {
-          "city": "melbourne",
-          "state": "VIC",
-          "dateLabel": "Fri 1 Jan 2027 (NYD)",
-          "dateIso": "2027-01-01",
-          "venueName": "The Nursery at Flemington, Melbourne"
-        }
-      ],
-      "priceAud": 179.9,
-      "status": "selling-fast",
-      "agency": "Humanitix",
-      "lineupUrl": "https://ltecnyd.com/",
-      "ticketUrl": "https://events.humanitix.com/ltecnyd",
-      "headliners": [
-        "Boys Noize",
-        "Joy Orbison",
-        "Anetha",
-        "Ewan McVicar"
-      ],
-      "fullLineup": [
-        "Boys Noize",
-        "Joy Orbison",
-        "Anetha",
-        "Ewan McVicar",
-        "Chaos in the CBD",
-        "Partiboi69",
-        "Jennifer Loveless",
-        "C.FRIM & Mirasia",
-        "Kirollus",
-        "Lady Shaka",
-        "Wax'o Paradiso",
-        "William Kiss"
-      ]
-    },
     {
       "id": "fest-laneway-2027",
       "name": "St. Jerome's Laneway Festival 2027",
